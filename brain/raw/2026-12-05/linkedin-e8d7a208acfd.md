@@ -1,0 +1,41 @@
+---
+author: Nest Hunters Real Estate LLC
+fetched_at: '2026-12-05T11:19:59.453341Z'
+id: e8d7a208acfd
+lane: lead
+published: ''
+source: linkedin
+title: '🚨 WE''RE HIRING | TEMPORARY ADMINISTRATOR 🚨
+
+
+  Nest Hunters Real Estate LLC is looking for an organized, responsible, and d'
+url: https://www.linkedin.com/posts/nesthunters_hiring-dubaijobs-administrator-activity-7534932642895687680-fbYM
+---
+
+🚨 WE'RE HIRING | TEMPORARY ADMINISTRATOR 🚨
+
+Nest Hunters Real Estate LLC is looking for an organized, responsible, and detail-oriented Administrator to join our team in Dubai.
+📍 Location: Business Bay, Dubai, UAE
+📅 Employment Type: Temporary (2 Months)
+💰 Salary: AED 4,000 per month
+
+Key Responsibilities:
+Handle daily administrative and office operations.
+Manage company documents, records, and filing.
+Prepare and organize contracts and paperwork.
+Coordinate with agents, clients, and management.
+Handle emails, calls, and general inquiries.
+Perform data entry and other administrative duties.
+
+Requirements:
+Previous administrative experience preferred.
+Real estate industry experience is an advantage.
+Good communication and organizational skills.
+Proficiency in Microsoft Office.
+Ability to multitask and work independently.
+Immediate availability is preferred.
+
+📩 Interested candidates?
+Send your CV to info@nesthunters.ae
+Join our team at Nest Hunters Real Estate LLC!
+#Hiring #DubaiJobs #Administrator #AdminJobs #TemporaryJob #RealEstateJobs #DubaiCareers #UAEJobs #NowHiring #NestHuntersRealEstate
